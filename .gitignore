@@ -1,0 +1,9 @@
+/build/
+# STEVE-1: the cloned code, its Python environment and the model weights are downloaded, not ours.
+steve/STEVE-1/
+steve/MineCLIP/
+steve/env/
+steve/weights/
+
+# Python bytecode
+__pycache__/
