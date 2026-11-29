@@ -1,0 +1,11 @@
+# Compiled output: the agent jars and the brain program
+/build/
+
+# What the brain saves while it runs
+brain/state/
+brain/recordings/
+
+# Downloads left over from the first project: the STEVE-1 and MineCLIP code, a Python
+# environment and model weights. Our own files from that project are in the branch
+# backup-mcp-agent-and-steve1.
+/backup/
