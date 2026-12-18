@@ -1,0 +1,22 @@
+[package]
+name = "engine"
+version = "0.1.0"
+edition = "2021"
+description = "Runs a brain of spiking neurons that learns to play Minecraft"
+
+# No outside crates: everything here is the Rust standard library.
+[dependencies]
+
+[[bin]]
+name = "engine"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+
+# Tests run the practice world for many thousands of ticks, which is too slow unoptimised.
+[profile.dev]
+opt-level = 2
+
+[profile.test]
+opt-level = 2

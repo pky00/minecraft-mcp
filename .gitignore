@@ -1,0 +1,17 @@
+# Compiled output: the agent jars and the brain program
+/build/
+
+# What the brain saves while it runs
+brain/state/
+brain/recordings/
+
+# Local backups, on this PC only.
+# - Downloads left over from the first project: the STEVE-1 and MineCLIP code, a Python
+#   environment and model weights. Our own files from that project are in the branch
+#   backup-mcp-agent-and-steve1.
+# - 2026-12-18_rust-engine_not-on-github: the saved brains, the recordings and the test
+#   world that go with the branch backup-rust-engine-2026-12-18.
+/backup/
+
+# The Rust build folder
+/engine/target/
